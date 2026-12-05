@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T04:27:11Z",
- "total": 109,
- "uniq": 63,
+ "generated": "2026-12-05T12:07:01Z",
+ "total": 112,
+ "uniq": 65,
  "days": {
   "2026-10-10": 1,
   "2026-10-17": 3,
@@ -35,7 +35,8 @@
   "2026-11-30": 1,
   "2026-12-01": 3,
   "2026-12-02": 1,
-  "2026-12-03": 4
+  "2026-12-03": 4,
+  "2026-12-04": 3
  },
  "countries": {
   "BR": 24,
@@ -44,8 +45,8 @@
   "PL": 7,
   "US": 6,
   "RU": 6,
+  "TW": 6,
   "LY": 4,
-  "TW": 4,
   "PH": 2,
   "SG": 2,
   "JP": 2,
@@ -59,7 +60,8 @@
   "BY": 1,
   "FR": 1,
   "SE": 1,
-  "EE": 1
+  "EE": 1,
+  "CH": 1
  },
  "cities": {
   "Europe/Berlin": 20,
@@ -67,9 +69,9 @@
   "America/Cuiaba": 14,
   "America/Sao_Paulo": 10,
   "Europe/Warsaw": 7,
+  "Asia/Taipei": 6,
   "Africa/Tripoli": 4,
   "America/Los_Angeles": 4,
-  "Asia/Taipei": 4,
   "Asia/Omsk": 3,
   "Europe/Moscow": 3,
   "America/Phoenix": 2,
@@ -86,15 +88,17 @@
   "Europe/Minsk": 1,
   "Europe/Paris": 1,
   "Europe/Stockholm": 1,
-  "Europe/Tallinn": 1
+  "Europe/Tallinn": 1,
+  "Europe/Zurich": 1
  },
  "langs": {
-  "en": 62,
+  "en": 64,
   "ru": 20,
   "pt": 16,
   "zh": 4,
   "de": 3,
   "it": 3,
-  "ja": 2
+  "ja": 2,
+  "fr": 1
  }
 }
