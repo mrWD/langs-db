@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T16:57:59Z",
- "total": 117,
+ "generated": "2026-12-10T18:26:30Z",
+ "total": 118,
  "uniq": 69,
  "days": {
   "2026-10-17": 3,
@@ -38,10 +38,11 @@
   "2026-12-04": 3,
   "2026-12-06": 3,
   "2026-12-07": 1,
-  "2026-12-08": 1
+  "2026-12-08": 1,
+  "2026-12-10": 1
  },
  "countries": {
-  "BR": 24,
+  "BR": 25,
   "DE": 20,
   "IT": 18,
   "US": 9,
@@ -69,7 +70,7 @@
  "cities": {
   "Europe/Berlin": 20,
   "Europe/Rome": 18,
-  "America/Cuiaba": 14,
+  "America/Cuiaba": 15,
   "America/Sao_Paulo": 10,
   "America/Los_Angeles": 7,
   "Asia/Taipei": 7,
@@ -98,7 +99,7 @@
  "langs": {
   "en": 68,
   "ru": 20,
-  "pt": 16,
+  "pt": 17,
   "zh": 5,
   "de": 3,
   "it": 3,
